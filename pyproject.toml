@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-doc-converter"
+version = "0.1.0"
+description = "Convert documents into LLM-friendly structures"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "OpenAI" }]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
