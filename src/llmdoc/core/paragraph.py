@@ -1,7 +1,17 @@
-"""Paragraph block model."""
+"""Bloque de texto plano (párrafo)."""
 
-from .block import Block
+from dataclasses import dataclass
+
+from llmdoc.core.block import Block, BlockType
 
 
+@dataclass
 class Paragraph(Block):
-    pass
+    content: str
+
+    @property
+    def block_type(self) -> BlockType:
+        return BlockType.TEXT
+
+    def __str__(self) -> str:
+        return self.content
