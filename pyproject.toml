@@ -22,3 +22,7 @@ testpaths = ["tests"]
 [tool.black]
 target-version = ["py311"]
 line-length = 100
+
+[[tool.mypy.overrides]]
+module = "fitz.*"
+ignore_missing_imports = true
